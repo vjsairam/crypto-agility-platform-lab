@@ -1,0 +1,4 @@
+quay.io/jetstack/cert-manager-controller:v1.22.0 cf1702d844d598bb53e8a4dd4effe4f841b3794859283f82fb8f450dd0e46802
+quay.io/jetstack/cert-manager-webhook:v1.22.0 22153db422d5069ee492b77d62891e4b8b9ab9dd11f18eaee0ff24d4af89ee5b
+quay.io/jetstack/cert-manager-cainjector:v1.22.0 bdadc8b553f396f148ad62586b573f8faf47a1e4fc4891114374e1ac387aa7ca
+nginx:rotation-11d27468bdce 83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce

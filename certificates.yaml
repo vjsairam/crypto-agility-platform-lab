@@ -1,0 +1,35 @@
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata: {name: bootstrap}
+spec:
+  selfSigned: {}
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata: {name: root}
+spec:
+  isCA: true
+  commonName: Lab Issuing CA
+  secretName: signing-ca
+  issuerRef: {name: bootstrap}
+---
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata: {name: internal}
+spec:
+  ca:
+    secretName: signing-ca
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: gateway
+  labels: {owner: checkout, supplier: internal}
+spec:
+  dnsNames: [orders.test]
+  secretName: issued
+  duration: 24h
+  renewBefore: 8h
+  privateKey:
+    rotationPolicy: Always
+  issuerRef: {name: internal}

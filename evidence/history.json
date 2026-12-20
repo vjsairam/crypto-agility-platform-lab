@@ -1,0 +1,86 @@
+[
+  {
+    "phase": "initial",
+    "observed": {
+      "dns": "orders.test",
+      "owner": "checkout",
+      "supplier": "internal",
+      "issuer": "internal",
+      "renewal": "cert-manager",
+      "expires": "2026-12-21T04:33:24Z",
+      "renew_at": "2026-12-20T20:33:24Z",
+      "revision": 1,
+      "issued": "326745acb8149fb037c569cb7c1570ab860739ce1aa81f8a5ad4ee061f1bf9d9",
+      "served": "326745acb8149fb037c569cb7c1570ab860739ce1aa81f8a5ad4ee061f1bf9d9"
+    },
+    "findings": []
+  },
+  {
+    "phase": "renewed",
+    "observed": {
+      "dns": "orders.test",
+      "owner": "checkout",
+      "supplier": "internal",
+      "issuer": "internal",
+      "renewal": "cert-manager",
+      "expires": "2026-12-21T04:33:28Z",
+      "renew_at": "2026-12-20T20:33:28Z",
+      "revision": 2,
+      "issued": "b0c736cd40e23e54ad2590267ddd7491c8c580e8f4af79394dbc5a6638bf44c6",
+      "served": "326745acb8149fb037c569cb7c1570ab860739ce1aa81f8a5ad4ee061f1bf9d9"
+    },
+    "findings": [
+      "orders.test: stale deployment"
+    ]
+  },
+  {
+    "phase": "deployed",
+    "observed": {
+      "dns": "orders.test",
+      "owner": "checkout",
+      "supplier": "internal",
+      "issuer": "internal",
+      "renewal": "cert-manager",
+      "expires": "2026-12-21T04:33:28Z",
+      "renew_at": "2026-12-20T20:33:28Z",
+      "revision": 2,
+      "issued": "b0c736cd40e23e54ad2590267ddd7491c8c580e8f4af79394dbc5a6638bf44c6",
+      "served": "b0c736cd40e23e54ad2590267ddd7491c8c580e8f4af79394dbc5a6638bf44c6"
+    },
+    "findings": []
+  },
+  {
+    "phase": "reverted",
+    "observed": {
+      "dns": "orders.test",
+      "owner": "checkout",
+      "supplier": "internal",
+      "issuer": "internal",
+      "renewal": "cert-manager",
+      "expires": "2026-12-21T04:33:28Z",
+      "renew_at": "2026-12-20T20:33:28Z",
+      "revision": 2,
+      "issued": "b0c736cd40e23e54ad2590267ddd7491c8c580e8f4af79394dbc5a6638bf44c6",
+      "served": "326745acb8149fb037c569cb7c1570ab860739ce1aa81f8a5ad4ee061f1bf9d9"
+    },
+    "findings": [
+      "orders.test: stale deployment"
+    ]
+  },
+  {
+    "phase": "restored",
+    "observed": {
+      "dns": "orders.test",
+      "owner": "checkout",
+      "supplier": "internal",
+      "issuer": "internal",
+      "renewal": "cert-manager",
+      "expires": "2026-12-21T04:33:28Z",
+      "renew_at": "2026-12-20T20:33:28Z",
+      "revision": 2,
+      "issued": "b0c736cd40e23e54ad2590267ddd7491c8c580e8f4af79394dbc5a6638bf44c6",
+      "served": "b0c736cd40e23e54ad2590267ddd7491c8c580e8f4af79394dbc5a6638bf44c6"
+    },
+    "findings": []
+  }
+]
